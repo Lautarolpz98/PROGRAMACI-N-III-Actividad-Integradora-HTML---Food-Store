@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Admin</title>
+</head>
+
+<body>
+    <header>
+        <h1>Panel de Administración</h1>
+        <ul>
+            <li><a href="/Index.html">Volver a la tienda</a></li>
+            <li><a href="">Cerrar Sesión</a></li>
+        </ul>
+    </header>
+    <hr>
+    <main>
+        <h2>Gestion de Productos</h2>
+        <button>+ Nuevo Producto</button>
+        <br>
+        <br>
+        <table border="1" cellpadding="10">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Imagen</th>
+                    <th>Nombre</th>
+                    <th>Categoría</th>
+                    <th>Precio</th>
+                    <th>Stock</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><img src="/assets/img/admin1.png" alt="Hamburguesa Triple" width="50" height="50"></td>
+                    <td>Hamburguesa Triple</td>
+                    <td>Hamburguesas</td>
+                    <td>$7000.00</td>
+                    <td>50</td>
+                    <td>
+                        <a href="">Editar</a> | <a href="">Borrar</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><img src="/assets/img/admin2.png" alt="Bebida" width="50" height="50"></td>
+                    <td> Coca-Cola </td>
+                    <td>Bebidas</td>
+                    <td>$1500.00</td>
+                    <td>30</td>
+                    <td>
+                        <a href="">Editar</a> | <a href="">Borrar</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><img src="/assets/img/admin3.png" alt="Papas Fritas" width="50" height="50"></td>
+                    <td>Papas con Cheddar</td>
+                    <td>Papas</td>
+                    <td>$3000.00</td>
+                    <td>20</td>
+                    <td>
+                        <a href="">Editar</a> | <a href="">Borrar</a>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+
+
+        <details>
+            <summary>📝Agregar producto rápido</summary>
+            <form action="">
+                <fieldset>
+                    <legend>Detalles del Producto</legend>
+
+                    <label for="nombre producto nuevo">Nombre:</label><br>
+                    <input type="text" id="nombre producto nuevo" placeholder="Nombre del producto"><br>
+                    <label for="precio">Precio:</label><br>
+                    <input type="number" id="precio" placeholder="Precio del producto"><br>
+                    <label for="stock">Stock Inicial:</label><br>
+                    <input type="number" id="stock" placeholder="Stock del producto"><br>
+                    <label>Categoría:</label><br>
+                    <select name="categoria">
+                        <option value="hamburguesas">Hamburguesas</option>
+                        <option value="pizzas">Pizzas</option>
+                        <option value="papas">Papas fritas</option>
+                        <option value="otros">Otros</option>
+                    </select><br>
+                    <label for="descripcion">Descripción:</label><br>
+                    <textarea id="descripcion" placeholder="Descripción del producto"></textarea><br>
+                    <button type="submit">Agregar Producto</button>
+                </fieldset>
+            </form>
+        </details>
+        <hr>
+
+        <footer>
+            <p>Panel de Administración v1.0</p>
+            © 2026 Food Store. Todos los derechos reservados.
+            <br>
+            <p>
+                📩 <strong>Contacto:</strong>
+                <a href="https://www.linkedin.com/in/lautaro-lopez-b56aa7305/?skipRedirect=true" target="_blank">
+                    LautaroLopez
+                </a>
+            </p>
+        </footer>
+    </main>
+
+</body>
+
+</html>
