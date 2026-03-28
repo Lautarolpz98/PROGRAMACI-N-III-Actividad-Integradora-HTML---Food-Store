@@ -4,14 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/Index.css">
     <title>Food Store 🍕</title>
 </head>
 
 <body>
     <header>
         <h1>🍔 Food Store 🍕</h1>
-    </header>
-    <nav>
+    
+    <nav class="navegacion">
         <ul>
             <li><a href="">Inicio</a></li>
             <li><a href="">Mis Pedidos</a></li>
@@ -19,47 +20,22 @@
             <li><a href="/admin.html">Panel Admin</a></li>
         </ul>
     </nav>
-    <hr>
+    </header>
     <aside>
         <h3>Categorias</h3>
-        <ul>
-            <li><a href="">Todas</a></li>
-            <li><a href="">Hamburguesas</a></li>
-            <li><a href="">Pizzas</a></li>
-            <li><a href="">Papas Fritas</a></li>
-            <li><a href="">Bebidas</a></li>
+        <ul id="lista-categorias">
         </ul>
     </aside>
     <main>
-        <form action="">
+        <form class="buscador" action="">
             <label for="search">Buscar Productos:</label>
             <input type="text" id="search" placeholder="ej: Hamburguesa doble">
             <button type="submit">Buscar</button>
         </form>
 
-        <section>
-            <h2>Productos Destacados</h2>
-            <article>
-                <img src="/assets/img/index1.png" alt="Hamburguesa con Queso">
-                <h3>Hamburguesa con Queso</h3>
-                <p>Carne 100% vacuna, queso derretido y mostaza, kétchup y cebolla triturada, es algo que nunca puede
-                    fallar. Un clásico que nunca pasa de moda.</p>
-                <P>Precio:<strong> $ 5.900,00</strong></P>
-                <button>Ver Detalles</button>
-                <button>Agregar al Carrito</button>
-            </article>
-            <article>
-                <img src="/assets/img/index2.png" alt="Doble Cuarto De Libra Con Queso">
-                <h3>Doble Cuarto De Libra Con Queso</h3>
-                <p>Hamburguesa con doble carne 100% vacuna, dos fetas de queso Cheddar, kétchup, mostaza y cebolla
-                    fresca</p>
-                <P>Precio:<strong> $ 13.300,00</strong></P>
-                <button>Ver Detalles</button>
-                <button>Agregar al Carrito</button>
-            </article>
-        </section>
-        <hr>
-        <footer>
+        <section id="contenedor-productos"></section>
+        
+        <footer class="footer">
             © 2026 Food Store. Todos los derechos reservados.
             <br>
             <p>
@@ -69,7 +45,12 @@
                 </a>
             </p>
         </footer>
+
+        <script src="./js/data.js"></script>
+        <script src="./js/main.js"></script>
+        
     </main>
+
 
 
 
